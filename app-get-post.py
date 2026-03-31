@@ -1,3 +1,3 @@
 print("teste")
-print("altrando.....")
+print("alterando.....")
 print("-") *39
